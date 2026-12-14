@@ -1,6 +1,6 @@
 # Veinte meses
 
-Ocho estrellas que forman una sola figura.
+Ocho luciérnagas, un frasco y una noche de julio.
 
 Sitio: https://lordmayes-cyber.github.io/messiversario20/
 
